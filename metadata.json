@@ -1,0 +1,6 @@
+{
+  "name": "AI World",
+  "description": "AI World — Roman Urdu and English AI chat assistant by Shahid with local history persistence and export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
